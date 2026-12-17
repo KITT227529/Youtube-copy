@@ -1,0 +1,8 @@
+.header-container{
+    margin: 0;
+    padding: 0px 16px;
+    height: 56px;
+    border: 1px solid red;
+    display: flex;
+    align-items: center;
+}

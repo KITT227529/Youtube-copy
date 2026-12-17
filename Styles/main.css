@@ -1,0 +1,20 @@
+.main-container{
+    margin: 0;
+    padding: 0;
+    border: 1px solid yellow;
+    height: flex 1;
+    width: 1460px;
+}
+
+.filter-container{
+    height: 56px;
+    padding: 0px 24px;
+    border: 1px solid lightgreen;
+    display: flex;
+    align-items: center;
+}
+
+.content-container{
+    border: 1px solid blue;
+    height: 560px;
+}
