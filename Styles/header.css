@@ -2,7 +2,40 @@
     margin: 0;
     padding: 0px 16px;
     height: 56px;
-    border: 1px solid red;
     display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-left-container{
+    display: flex;
+}
+
+.menu-btn{
+    height: 40px;
+    width: 40px;
+    background-color: transparent;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.menu-btn:hover{
+    background-color: rgb(64, 64, 64);
+}
+
+.youtube-logo{
+    height: 40px;
+    padding-left: 1.5px;
+}
+
+.header-middle-container{
+    height: 40px;
+    width: 732px;
+    display: flex;
+    justify-content: center;
     align-items: center;
 }
