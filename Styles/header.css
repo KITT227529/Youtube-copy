@@ -81,3 +81,33 @@
 .voice-search-btn{
     margin-left: 10px;
 }
+
+.header-right-container{
+    height: 56px;
+    display: flex;
+    align-items: center;
+}
+
+.create-btn{
+    height: 40px;
+    width: 132px;
+    margin-right: 8px;
+    border: none;
+    border-radius: 20px;
+}
+
+.notifications-btn{
+    height: 40px;
+    width: 40px;
+    margin-right: 8px;
+    border: none;
+    border-radius: 20px;
+}
+
+.profile-btn{
+    height: 34px;
+    width: 34px;
+    margin-left: 15px;
+    border: none;
+    border-radius: 20px;
+}
