@@ -33,9 +33,51 @@
 }
 
 .header-middle-container{
-    height: 40px;
+    height: 56px;
     width: 732px;
     display: flex;
     justify-content: center;
+    padding-top: 14px;
+}
+
+.searchbar-container{
+    height: 38px;
+    margin-top: 1px;
+    display: flex;
     align-items: center;
+    border: 0.8px solid rgb(48, 48, 48);
+    border-radius: 20px;
+}
+
+.searchbar-div{
+    display: flex;
+    align-items: center;
+}
+
+.searchbar{
+    height: 36.4px;
+    background-color: rgb(18, 18, 18);
+    padding-left: 16px;
+    border: none;
+    border-top-left-radius: 40px;
+    border-bottom-left-radius: 40px;
+    display: flex;
+    align-items: center;
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 14px;
+    font-stretch: 100%;
+}
+
+.keyboard-btn{
+    background-color: transparent;
+    border: none;
+}
+
+.search-btn{
+    background-color: rgba(255, 255, 255, 0.08);
+    border: none;
+}
+
+.voice-search-btn{
+    margin-left: 10px;
 }
