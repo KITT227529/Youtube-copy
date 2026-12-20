@@ -30,6 +30,7 @@
 .youtube-logo{
     height: 40px;
     padding-left: 1.5px;
+    cursor: pointer;
 }
 
 .header-middle-container{
@@ -52,6 +53,10 @@
 .searchbar-div{
     display: flex;
     align-items: center;
+    background-color: rgb(18, 18, 18);
+    border-top-left-radius: 40px;
+    border-bottom-left-radius: 40px;
+    position: relative;
 }
 
 .searchbar{
@@ -64,22 +69,43 @@
     display: flex;
     align-items: center;
     font-family: Roboto, Arial, sans-serif;
-    font-size: 14px;
+    font-size: 15px;
     font-stretch: 100%;
 }
 
 .keyboard-btn{
     background-color: transparent;
     border: none;
+    position: absolute;
+    right: 5px;
+    cursor: pointer;
 }
 
 .search-btn{
+    height: 38px;
+    width: 64px;
     background-color: rgba(255, 255, 255, 0.08);
     border: none;
+    border-left: 0.8px solid rgb(48, 48, 48);
+    border-top-right-radius: 40px;
+    border-bottom-right-radius: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
 }
 
 .voice-search-btn{
-    margin-left: 10px;
+    height: 40px;
+    width: 40px;
+    margin-left: 16px;
+    background-color: rgba(255, 255, 255, 0.08);
+    border: none;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
 }
 
 .header-right-container{
@@ -94,6 +120,7 @@
     margin-right: 8px;
     border: none;
     border-radius: 20px;
+    cursor: pointer;
 }
 
 .notifications-btn{
@@ -102,6 +129,7 @@
     margin-right: 8px;
     border: none;
     border-radius: 20px;
+    cursor: pointer;
 }
 
 .profile-btn{
@@ -110,4 +138,5 @@
     margin-left: 15px;
     border: none;
     border-radius: 20px;
+    cursor: pointer;
 }
