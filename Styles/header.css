@@ -44,6 +44,7 @@
 .searchbar-container{
     height: 38px;
     margin-top: 1px;
+    margin-left: 60px;
     display: flex;
     align-items: center;
     border: 0.8px solid rgb(48, 48, 48);
@@ -51,6 +52,7 @@
 }
 
 .searchbar-div{
+    width: 532px;
     display: flex;
     align-items: center;
     background-color: rgb(18, 18, 18);
@@ -117,26 +119,56 @@
 .create-btn{
     height: 40px;
     width: 132px;
+    background-color: rgba(255, 255, 255, 0.08);
     margin-right: 8px;
     border: none;
     border-radius: 20px;
     cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.create-text{
+    padding-left: 5px;
+    font-size: 14px;
+    font-weight: bolder;
 }
 
 .notifications-btn{
     height: 40px;
     width: 40px;
+    background-color: transparent;
     margin-right: 8px;
     border: none;
     border-radius: 20px;
     cursor: pointer;
 }
 
+.notifications-btn:hover, .create-btn:hover, .voice-search-btn:hover{
+    background-color: rgb(63, 63, 63);
+}
+
+.notifications-icon{
+    height: 26px;
+    padding-top: 2px;
+}
+
 .profile-btn{
-    height: 34px;
-    width: 34px;
+    height: 32px;
+    width: 32px;
+    background-color: transparent;
     margin-left: 15px;
+    margin-right: 8px;
     border: none;
     border-radius: 20px;
     cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-img{
+    height: 32px;
+    border-radius: 28px;
 }
