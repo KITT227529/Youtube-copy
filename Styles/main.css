@@ -9,8 +9,23 @@
 .filter-container{
     height: 56px;
     padding: 0px 24px;
-    border: 1px solid lightgreen;
     display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.filter-btn{
+    height: 32px;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 0px 12px;
+    color: rgb(241, 241, 241);
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 550;
+    border: none;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
     align-items: center;
 }
 
