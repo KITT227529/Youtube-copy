@@ -3,5 +3,8 @@
     padding: 0px 4px;
     width: 64px;
     height: 620px;
-    background-color: orange;
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }

@@ -20,7 +20,7 @@
     padding: 1px 12px 0px 12px;
     color: rgb(241, 241, 241);
     font-family: Roboto, Arial, sans-serif;
-    font-size: 13.5px;
+    font-size: 14px;
     font-weight: bold;
     white-space-collapse: collapse;
     border: none;
@@ -32,6 +32,7 @@
 }
 
 .active-filter-btn{
+    font-weight: 500;
     background-color: rgb(241, 241, 241);
     color: rgb(15, 15, 15);
 }
