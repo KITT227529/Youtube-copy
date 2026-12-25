@@ -118,6 +118,27 @@
     justify-content: center;
     align-items: center;
     cursor: pointer;
+    position: relative;
+}
+
+.voice-search-btn-name{
+    width: 104px;
+    background-color: rgba(105, 105, 105, 0.927);
+    font-size: 12px;
+    padding: 9.5px 8px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    bottom: -48.5px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.26s;
+}
+
+.voice-search-btn:hover .voice-search-btn-name{
+    opacity: 1;
 }
 
 .header-right-container{
@@ -157,6 +178,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
+    position: relative;
 }
 
 .notifications-btn:hover, .create-btn:hover, .voice-search-btn:hover{
@@ -165,6 +187,25 @@
 
 .notifications-icon{
     height: 26px;
+}
+
+.notifications-btn-name{
+    background-color: rgba(105, 105, 105, 0.927);
+    font-size: 12px;
+    padding: 9.5px 8px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    bottom: -48.5px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.26s;
+}
+
+.notifications-btn:hover .notifications-btn-name{
+    opacity: 1;
 }
 
 .profile-btn{
