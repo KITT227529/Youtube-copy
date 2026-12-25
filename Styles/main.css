@@ -1,40 +1,10 @@
 .main-container{
-    margin: 0;
+    margin-top: 112px;
+    margin-left: 72px;
     padding: 0;
     background-color: transparent;
     height: flex 1;
     width: 1460px;
-}
-
-.filter-container{
-    height: 56px;
-    padding: 0px 24px;
-    display: flex;
-    align-items: center;
-    gap: 12px;
-}
-
-.filter-btn{
-    height: 32px;
-    background-color: rgba(255, 255, 255, 0.1);
-    padding: 1px 12px 0px 12px;
-    color: rgb(241, 241, 241);
-    font-family: Roboto, Arial, sans-serif;
-    font-size: 14px;
-    font-weight: bold;
-    white-space-collapse: collapse;
-    border: none;
-    border-radius: 8px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    cursor: pointer;
-}
-
-.active-filter-btn{
-    font-weight: 500;
-    background-color: rgb(241, 241, 241);
-    color: rgb(15, 15, 15);
 }
 
 .content-container{
@@ -48,7 +18,7 @@
     height: 334.638px;
     width: 456.263px;
     margin: 0px 8px 36px 8px;
-    background-color: red;
+    background-color: #E8E4ED;
 }
 
 .test-div2{
