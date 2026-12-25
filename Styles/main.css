@@ -38,6 +38,29 @@
 }
 
 .content-container{
-    background-color: darkblue;
+    padding-top: 24px;
+    margin: 0px 16px;
     height: 560px;
+    display: flex;
+}
+
+.test-div{
+    height: 334.638px;
+    width: 456.263px;
+    margin: 0px 8px 36px 8px;
+    background-color: red;
+}
+
+.test-div2{
+    height: 334.638px;
+    width: 456.263px;
+    margin: 0px 8px 36px 8px;
+    background-color: blue;
+}
+
+.test-div3{
+    height: 334.638px;
+    width: 456.263px;
+    margin: 0px 8px 36px 8px;
+    background-color: green;
 }
