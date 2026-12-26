@@ -1,6 +1,7 @@
 .main-container{
-    margin-top: 112px;
-    margin-left: 72px;
+    margin-top: 136px;
+    margin-left: 96px;
+    margin-right: 24px;
     padding: 0;
     background-color: transparent;
     height: flex 1;
@@ -8,29 +9,26 @@
 }
 
 .content-container{
-    padding-top: 24px;
-    margin: 0px 16px;
-    height: 560px;
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 16px;
+    row-gap: 36px;
 }
 
 .test-div{
     height: 334.638px;
     width: 456.263px;
-    margin: 0px 8px 36px 8px;
     background-color: #E8E4ED;
 }
 
 .test-div2{
     height: 334.638px;
     width: 456.263px;
-    margin: 0px 8px 36px 8px;
     background-color: blue;
 }
 
 .test-div3{
     height: 334.638px;
     width: 456.263px;
-    margin: 0px 8px 36px 8px;
     background-color: green;
 }
