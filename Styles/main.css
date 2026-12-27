@@ -20,7 +20,7 @@
 }
 
 .thumbnail-container{
-    margin-bottom: 9.8px;
+    margin-bottom: 10px;
 }
 
 .thumbnail{
@@ -45,27 +45,49 @@
 .video-title{
     color: rgb(241, 241, 241);
     font-family: Roboto, Arial, sans-serif;
-    font-size: 14px;
+    font-size: 14.8px;
     font-weight: bold;
-    line-height: 20px;
+    line-height: 22px;
 }
 
 .video-details-container{
     margin-top: 2px;
     display: flex;
-    gap: 10px;
+    align-items: baseline;
+    gap: 8px;
 }
 
-.video-details-container p{
+.video-author, .view-count, .upload-date{
     color: rgb(170, 170, 170);
     font-family: Roboto, Arial, sans-serif;
     font-size: 14px;
 }
 
-.test-div2{
-    background-color: blue;
+.play-icon {
+    width: 15px;
+    height: 15px;
+    flex-shrink: 0;
+    transform: translateY(2.5px);
 }
 
-.test-div3{
-    background-color: green;
+.video-more-btn{
+    margin-top: -6px;
+    margin-left: 10px;
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 20px;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.video-more-btn:hover{
+    background-color: rgba(105, 105, 105, 0.927);
+}
+
+.test-div2{
+    background-color: blue;
 }
