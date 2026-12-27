@@ -61,6 +61,10 @@
     padding-left: 8px;
 }
 
+.sponsor-info{
+    padding-left: 12px;
+}
+
 .video-title{
     color: rgb(241, 241, 241);
     font-family: Roboto, Arial, sans-serif;
@@ -76,10 +80,24 @@
     gap: 8px;
 }
 
-.video-author, .view-count, .upload-date{
+.sponsor-details-container{
+    margin-top: 7px;
+    display: flex;
+    align-items: baseline;
+    gap: 2px;
+}
+
+.video-author, .view-count, .upload-date, .sponsor-name{
     color: rgb(170, 170, 170);
     font-family: Roboto, Arial, sans-serif;
     font-size: 14px;
+}
+
+.sponsor{
+    color: rgb(241, 241, 241);
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
 }
 
 .play-icon {
@@ -105,6 +123,32 @@
 
 .video-more-btn:hover{
     background-color: rgba(105, 105, 105, 0.927);
+}
+
+.sponsor-btns-container{
+    margin-top: 12px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px;
+}
+
+.sponsor-btns-container button{
+    height: 40px;
+    border-radius: 20px;
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.sponsor-btn1{
+    color: rgb(241, 241, 241);
+    background: linear-gradient(
+        180deg,
+        rgb(50, 50, 50) 0%,
+        rgb(39, 39, 39) 100%
+    );
+    border: none;
 }
 
 .test-div2{
