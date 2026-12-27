@@ -143,11 +143,17 @@
 
 .sponsor-btn1{
     color: rgb(241, 241, 241);
-    background: linear-gradient(
-        180deg,
-        rgb(50, 50, 50) 0%,
-        rgb(39, 39, 39) 100%
-    );
+    background:
+        linear-gradient(180deg, rgb(50, 50, 50), rgb(39, 39, 39)) padding-box,
+        linear-gradient(180deg, rgb(71, 71, 71), rgb(39, 39, 39)) border-box;
+    border: 1px solid transparent
+}
+
+.sponsor-btn1:hover{
+    background: rgb(71, 71, 71);
+}
+
+.sponsor-btn2{
     border: none;
 }
 

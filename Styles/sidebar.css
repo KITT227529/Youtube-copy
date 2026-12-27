@@ -9,6 +9,7 @@
     flex-direction: column;
     align-items: center;
     position: fixed;
+    z-index: 1000;
 }
 
 .nav-element-btn{
