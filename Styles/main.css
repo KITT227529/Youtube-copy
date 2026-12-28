@@ -47,6 +47,11 @@
     bottom: 10px;
 }
 
+.video-time img{
+    height: 14px;
+    margin-right: 2px;
+}
+
 .sponsor-link{
     padding: 8px;
     background-color: rgba(15, 15, 15, 0.9);
@@ -75,7 +80,7 @@
     padding-left: 12px;
 }
 
-.video-title{
+.video-title, .short-title{
     color: rgb(241, 241, 241);
     font-family: Roboto, Arial, sans-serif;
     font-size: 14.8px;
@@ -232,6 +237,24 @@
     font-weight: 700;
 }
 
-.shorts-section{
+.shorts-title-more-btn{
+    margin-right: 2px;
+    border: none;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
 
+.shorts-section{
+    margin-bottom: 54px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    column-gap: 16px;
+    row-gap: 36px;
+}
+
+.short-container{
+    background-color: aliceblue;
 }
