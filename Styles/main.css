@@ -47,6 +47,16 @@
     bottom: 10px;
 }
 
+.sponsor-link{
+    padding: 8px;
+    background-color: rgba(15, 15, 15, 0.9);
+    border: none;
+    border-radius: 30px;
+    position: absolute;
+    right: 8px;
+    bottom: 10px;
+}
+
 .video-info-grid{
     display: grid;
     grid-template-columns: 36px 1fr 40px;
@@ -125,6 +135,45 @@
     background-color: rgba(105, 105, 105, 0.927);
 }
 
+.sponsor-more-btn{
+    margin-top: -6px;
+    margin-left: 7px;
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 20px;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    position: relative;
+}
+
+.sponsor-more-btn:hover{
+    background-color: rgba(105, 105, 105, 0.927);
+}
+
+.sponsor-more-name{
+    width: 104px;
+    background-color: rgba(105, 105, 105, 0.927);
+    font-size: 12px;
+    padding: 9.5px 0px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    bottom: -49px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.26s;
+}
+
+.sponsor-more-btn:hover .sponsor-more-name{
+    opacity: 1;
+}
+
 .sponsor-btns-container{
     margin-top: 12px;
     display: grid;
@@ -157,6 +206,32 @@
     border: none;
 }
 
-.test-div2{
-    background-color: blue;
+.shorts-title-div{
+    height: 40px;
+    margin: 36px 0px 18px 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.shorts-logo-div{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.shorts-logo{
+    height: 20px;
+    padding-bottom: 0.45px;
+}
+
+.shorts-title{
+    color: rgb(241, 241, 241);
+    font-family: "YouTube Marquee", Roboto, Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.shorts-section{
+
 }
