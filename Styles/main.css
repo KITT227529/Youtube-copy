@@ -12,10 +12,12 @@
     grid-template-columns: 1fr 1fr 1fr;
     column-gap: 16px;
     row-gap: 36px;
+    align-items: start;
 }
 
 .video-container{
     cursor: pointer;
+    align-items: start;
 }
 
 .thumbnail-container{
