@@ -160,6 +160,11 @@
     opacity: 1;
 }
 
+.sponsor-hover{
+    border: 1px solid rgb(63, 63, 63);
+    background: transparent;
+}
+
 .sponsor-more-btn{
     margin-top: -6px;
     margin-left: 7px;
