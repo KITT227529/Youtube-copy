@@ -2,9 +2,9 @@
     margin-top: 136px;
     margin-left: 96px;
     margin-right: 24px;
+    margin-bottom: 50px;
     padding: 0;
     background-color: transparent;
-    height: flex 1;
 }
 
 .content-container{
@@ -72,6 +72,11 @@
     grid-template-columns: 36px 1fr 40px;
 }
 
+.sponsor-info-grid2{
+    display: grid;
+    grid-template-columns: 1fr 40px;
+}
+
 .channel-pic{
     width: 36px;
     border-radius: 18px;
@@ -83,6 +88,10 @@
 
 .sponsor-info{
     padding-left: 12px;
+}
+
+.sponsor-info2{
+    padding-left: 0px;
 }
 
 .video-title{
